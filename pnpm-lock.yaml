@@ -126,12 +126,12 @@ importers:
 
   libs/workspace-generator:
     dependencies:
-      '@devhub/mern-plugin':
-        specifier: workspace:*
-        version: link:../mern-plugin
       create-nx-workspace:
         specifier: 23.3.0
         version: 23.3.0
+      mern-app-plugin:
+        specifier: workspace:*
+        version: link:../mern-plugin
       tslib:
         specifier: ^2.3.0
         version: 2.8.1

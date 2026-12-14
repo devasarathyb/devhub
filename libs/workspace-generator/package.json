@@ -1,6 +1,6 @@
 {
   "name": "create-devhub-workspace",
-  "version": "0.0.1",
+  "version": "0.0.2",
   "type": "module",
   "module": "./dist/index.js",
   "files": [
@@ -24,11 +24,11 @@
     },
     "sourceRoot": "libs/workspace-generator/bin",
     "implicitDependencies": [
-      "@devhub/mern-plugin"
+      "mern-app-plugin"
     ]
   },
   "dependencies": {
-    "@devhub/mern-plugin": "workspace:*",
+    "mern-app-plugin": "workspace:*",
     "create-nx-workspace": "23.3.0",
     "tslib": "^2.3.0"
   },

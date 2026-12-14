@@ -20,7 +20,7 @@ export async function presetGenerator(tree: Tree, options: PresetGeneratorSchema
   });
 
   const installPlugin = addDependenciesToPackageJson(tree, {}, {
-    '@devhub/mern-plugin': pluginPackage.version,
+    'mern-app-plugin': pluginPackage.version,
   });
 
   await formatFiles(tree);
