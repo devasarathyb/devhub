@@ -1,5 +1,5 @@
 {
-  "name": "@devhubapp/mern-plugin",
+  "name": "mern-app-plugin",
   "version": "0.0.1",
   "type": "commonjs",
   "main": "./dist/index.js",
