@@ -28,6 +28,7 @@
     ]
   },
   "dependencies": {
+    "@devhub/mern-plugin": "workspace:*",
     "create-nx-workspace": "23.3.0",
     "tslib": "^2.3.0"
   },

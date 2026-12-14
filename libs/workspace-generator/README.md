@@ -1,14 +1,16 @@
-# DevHub workspace generator
+# DevHub workspace creator
 
-This package contains the CLI wrapper that creates an Nx workspace using the
-workspace preset from `@devhub/mern-plugin`.
+This package creates an Nx workspace using the preset from
+`@devhub/mern-plugin`. The preset adds the plugin as a workspace dependency,
+so the app-generation command is available immediately.
 
 ```powershell
 pnpm create devhub-workspace my-workspace
+cd my-workspace
+pnpm nx g @devhub/mern-plugin:application my-app --type=fullstack
 ```
 
-The created workspace includes the `@devhub/mern-plugin` generator. Generate
-only the application parts you need:
+Choose `frontend`, `backend`, or `fullstack`:
 
 ```powershell
 pnpm nx g @devhub/mern-plugin:application my-app --type=frontend

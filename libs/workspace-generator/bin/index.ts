@@ -13,10 +13,10 @@ async function main() {
 
   console.log(`Creating the workspace: ${name}`);
 
-  const presetVersion = require('../../package.json').version;
+  const pluginVersion = require('@devhub/mern-plugin/package.json').version;
 
   const { directory } = await createWorkspace(
-    `@devhub/mern-plugin@${presetVersion}`,
+    `@devhub/mern-plugin@${pluginVersion}`,
     {
       name,
       nxCloud: 'skip',
